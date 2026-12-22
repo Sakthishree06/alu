@@ -1,4 +1,4 @@
-
+//alu tb
 module tb_alu;
 
 reg [3:0] A, B;
