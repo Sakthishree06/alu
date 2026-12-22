@@ -1,4 +1,4 @@
-//alu project
+//alu code
 module alu (
     input [3:0] A,
     input [3:0] B,
